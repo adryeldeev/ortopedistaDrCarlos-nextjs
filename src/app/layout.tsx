@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   applicationName: siteConfig.name,
   category: "health",
-  authors: [{ name: "Clinica Ortopedica Exemplo" }],
+  authors: [{ name: "Clínica Ortopédica Exemplo" }],
   keywords: [...siteConfig.keywords],
   alternates: {
     canonical: "/",

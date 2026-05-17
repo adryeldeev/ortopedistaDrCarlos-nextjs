@@ -2,24 +2,24 @@ import React from 'react'
 
 const perguntas = [
   {
-    question: 'O consultorio atende convenios?',
+    question: 'O consultório atende convênios?',
     answer:
-      'Atendemos de forma particular, com possibilidade de reembolso de acordo com o seu plano. Nossa equipe orienta voce com os documentos necessarios.',
+      'Atendemos de forma particular, com possibilidade de reembolso de acordo com o seu plano. Nossa equipe orienta você com os documentos necessários.',
   },
   {
-    question: 'Onde fica a clinica?',
+    question: 'Onde fica a clínica?',
     answer:
-      'Estamos em regiao de facil acesso, com opcoes de estacionamento proximas para tornar sua visita mais pratica e tranquila.',
+      'Estamos em região de fácil acesso, com opções de estacionamento próximas para tornar sua visita mais prática e tranquila.',
   },
   {
     question: 'Preciso levar exames antigos na primeira consulta?',
     answer:
-      'Sim. Se voce tiver exames anteriores, leve todos. Eles ajudam a entender melhor sua evolucao e a acelerar um diagnostico preciso.',
+      'Sim. Se você tiver exames anteriores, leve todos. Eles ajudam a entender melhor sua evolução e a acelerar um diagnóstico preciso.',
   },
   {
-    question: 'Em quanto tempo comeco a sentir melhora?',
+    question: 'Em quanto tempo começo a sentir melhora?',
     answer:
-      'O tempo varia conforme o quadro de cada paciente, mas nosso foco e aliviar a dor com seguranca e devolver sua mobilidade o quanto antes.',
+      'O tempo varia conforme o quadro de cada paciente, mas nosso foco é aliviar a dor com segurança e devolver sua mobilidade o quanto antes.',
   },
 ]
 
@@ -30,7 +30,7 @@ const Faq = () => {
         <div className="mb-10 text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-teal-600">FAQ</p>
           <h2 className="mt-2 text-3xl font-extrabold text-zinc-900 sm:text-4xl">
-            Duvidas frequentes
+            Dúvidas frequentes
           </h2>
         </div>
 

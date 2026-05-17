@@ -4,26 +4,26 @@ import Image from 'next/image'
 const cases = [
   {
     image: '/case1.jpg',
-    alt: 'Paciente voltando a praticar esporte apos tratamento ortopedico',
-    title: 'Do joelho lesionado ao retorno em quadra',
+    alt: 'Paciente voltando a praticar esporte após tratamento ortopédico',
+    title: 'Do joelho lesionado ao retorno em campo',
     description:
-      'Depois de meses com dor e inseguranca para saltar, o paciente retomou os treinos com um plano progressivo e seguro.',
-    result: 'Voltou a jogar em nivel competitivo sem dor limitante.',
+      'Depois de meses com dor e insegurança para saltar, o paciente retomou os treinos com um plano progressivo e seguro.',
+    result: 'Voltou a jogar em nível competitivo sem dor limitante.',
   },
   {
     image: '/case2.jpg',
-    alt: 'Paciente sorrindo durante viagem apos recuperacao da mobilidade',
-    title: 'Recuperou a confianca para viajar novamente',
+    alt: 'Paciente sorrindo durante viagem após recuperação da mobilidade',
+    title: 'Recuperou a confiança para viajar novamente',
     description:
-      'Com dor cronica na lombar, atividades simples viraram desafio. A abordagem individualizada trouxe estabilidade e alivio.',
-    result: 'Conseguiu voltar a viajar e caminhar longas distancias com conforto.',
+      'Com dor crônica na lombar, atividades simples viraram desafio. A abordagem individualizada trouxe estabilidade e alívio.',
+    result: 'Conseguiu voltar a viajar e caminhar longas distâncias com conforto.',
   },
   {
     image: '/case3.jpg',
-    alt: 'Paciente comemorando conquista pessoal apos reabilitacao ortopedica',
-    title: 'Vitoria apos um processo de reabilitacao consistente',
+    alt: 'Paciente comemorando conquista pessoal após reabilitação ortopédica',
+    title: 'Vitória após um processo de reabilitação consistente',
     description:
-      'A evolucao aconteceu em etapas, com acompanhamento proximo e ajustes no tratamento conforme a resposta clinica.',
+      'A evolução aconteceu em etapas, com acompanhamento próximo e ajustes no tratamento conforme a resposta clínica.',
     result: 'Retomou rotina ativa e metas pessoais com mais liberdade de movimento.',
   },
 ]
@@ -35,10 +35,10 @@ const Cases = () => {
         <div className="mb-12 flex flex-col items-center gap-3 text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-teal-600">Cases</p>
           <h2 className="text-3xl font-extrabold text-zinc-900 sm:text-4xl">
-            Historias reais de superacao
+            Histórias reais de superação
           </h2>
           <p className="max-w-3xl text-zinc-600">
-            Cada caso representa uma conquista apos dor, disciplina e tratamento correto.
+            Cada caso representa uma conquista após dor, disciplina e tratamento correto.
           </p>
         </div>
 

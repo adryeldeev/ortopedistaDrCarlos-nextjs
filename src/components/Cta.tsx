@@ -12,13 +12,13 @@ const Cta = () => {
           <div className="relative z-10 flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
             <div className="max-w-2xl space-y-3">
               <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-300">
-                Hora de dar o proximo passo
+                Hora de dar o próximo passo
               </p>
               <h2 className="text-3xl font-extrabold leading-tight sm:text-4xl">
-                Sua mobilidade pode comecar a mudar hoje
+                Sua mobilidade pode começar a mudar hoje
               </h2>
               <p className="text-zinc-200">
-                Fale com nossa equipe e agende sua avaliacao para descobrir a causa real da sua dor.
+                Fale com nossa equipe e agende sua avaliação para descobrir a causa real da sua dor.
               </p>
             </div>
 

@@ -3,7 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import drRicardoMendes from '../../public/drRicardoMendes.png'
 
-const selos = ['Sao Paulo Ortopedia', 'Medicina USP']
+const selos = ['São Paulo Ortopedia', 'Medicina USP']
 
 const Sobre = () => {
     return (
@@ -37,10 +37,10 @@ const Sobre = () => {
 
                         <div className="space-y-4 border-t border-zinc-200 pt-6 text-base leading-relaxed text-zinc-700 sm:text-lg">
                             <p>
-                                Olá, Sou Dr. Carlos Mendes. Minha paixao pela ortopedia nasceu do desejo de ver meus pacientes recuperarem a alegria de se moverem sem limitacoes.
+                                Olá, sou Dr. Carlos Mendes. Minha paixão pela ortopedia nasceu do desejo de ver meus pacientes recuperarem a alegria de se moverem sem limitações.
                             </p>
                             <p>
-                                Com mais de 15 anos de dedicacao e especializacao em tecnicas minimamente invasivas, meu compromisso e fornecer nao apenas tratamentos avancados, mas uma abordagem humana e personalizada que respeita sua historia e objetivos.
+                                Com mais de 15 anos de dedicação e especialização em técnicas minimamente invasivas, meu compromisso é fornecer não apenas tratamentos avançados, mas uma abordagem humana e personalizada que respeita sua história e objetivos.
                             </p>
                             <p>
                                 Acredito que a medicina verdadeira combina excelencia tecnica com empatia constante.
@@ -72,7 +72,7 @@ const Sobre = () => {
                                     href="#contato"
                                     className="inline-flex items-center justify-center rounded-full border border-teal-700 px-6 py-3 text-sm font-bold text-teal-700 transition hover:bg-teal-50"
                                 >
-                                    Falar com a clinica
+                                    Falar com a clínica
                                 </Link>
                             </div>
                         </div>

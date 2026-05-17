@@ -2,12 +2,12 @@ import React from 'react'
 
 const passos = [
   {
-    title: 'Agende o seu horario',
+    title: 'Agende o seu horário',
     description:
-      'Clique no botao e fale direto com nossa equipe pelo WhatsApp.',
+      'Clique no botão e fale direto com nossa equipe pelo WhatsApp.',
   },
   {
-    title: 'Avaliacao personalizada',
+    title: 'Avaliação personalizada',
     description:
       'No dia da consulta, investigamos a causa real da sua dor.',
   },

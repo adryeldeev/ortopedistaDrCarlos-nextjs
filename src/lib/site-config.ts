@@ -9,13 +9,13 @@ export const siteConfig = {
   name: " Dr. Carlos Mendes",
   url: "https://www.seu-dominio.com.br",
   description:
-    "Atendimento ortopedico especializado com foco em diagnostico preciso, tratamento individualizado e recuperacao funcional.",
+    "Atendimento ortopédico especializado com foco em diagnóstico preciso, tratamento individualizado e recuperação funcional.",
   keywords: [
     "ortopedista",
-    "clinica ortopedica",
+    "clínica ortopédica",
     "traumatologia",
-    "tratamento ortopedico",
-    "saude musculoesqueletica",
+    "tratamento ortopédico",
+    "saúde musculoesquelética",
   ],
 } as const;
 
@@ -24,24 +24,24 @@ export const services: Service[] = [
     slug: "coluna",
     title: "Tratamento de Coluna",
     summary:
-      "Avaliacao e acompanhamento de dores cervicais, toracicas e lombares.",
+      "Avaliação e acompanhamento de dores cervicais, torácicas e lombares.",
     content:
-      "Atendimento focado em alivio da dor, melhora da mobilidade e reabilitacao progressiva com plano terapeutico personalizado.",
+      "Atendimento focado em alívio da dor, melhora da mobilidade e reabilitação progressiva com plano terapêutico personalizado.",
   },
   {
     slug: "joelho",
     title: "Especialidade em Joelho",
     summary:
-      "Cuidado para lesoes ligamentares, meniscais e desgaste articular.",
+      "Cuidado para lesões ligamentares, meniscais e desgaste articular.",
     content:
-      "Diagnostico completo e condutas modernas para recuperar estabilidade, funcao e desempenho nas atividades diarias.",
+      "Diagnóstico completo e condutas modernas para recuperar estabilidade, função e desempenho nas atividades diárias.",
   },
   {
     slug: "ombro",
     title: "Tratamento de Ombro",
     summary:
-      "Condicoes como tendinites, bursites e instabilidades do ombro.",
+      "Condições como tendinites, bursites e instabilidades do ombro.",
     content:
-      "Abordagem clinica e cirurgica quando necessario, priorizando retorno seguro ao movimento sem dor.",
+      "Abordagem clínica e cirúrgica quando necessário, priorizando retorno seguro ao movimento sem dor.",
   },
 ];

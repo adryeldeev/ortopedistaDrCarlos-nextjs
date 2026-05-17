@@ -3,7 +3,7 @@ import React from 'react'
 const depoimentos = [
   {
     quote:
-      'Achei que teria que parar de correr por causa do joelho. O Dr. Carlos fez um diagnostico preciso e hoje estou sem dor.',
+      'Achei que teria que parar de correr por causa do joelho. O Dr. Carlos fez um diagnóstico preciso e hoje estou sem dor.',
     author: 'Roberto S.',
   },
   {
@@ -13,7 +13,7 @@ const depoimentos = [
   },
   {
     quote:
-      'Cheguei com dor no ombro ha meses e em poucas semanas ja senti diferenca real no dia a dia.',
+      'Cheguei com dor no ombro há meses e em poucas semanas já senti diferença real no dia a dia.',
     author: 'Fernanda A.',
   },
   {
@@ -23,12 +23,12 @@ const depoimentos = [
   },
   {
     quote:
-      'Depois da avaliacao personalizada, voltei a caminhar sem medo de travar a lombar durante o trabalho.',
+      'Depois da avaliação personalizada, voltei a caminhar sem medo de travar a lombar durante o trabalho.',
     author: 'Juliana R.',
   },
   {
     quote:
-      'Gostei muito da atencao em cada etapa. Hoje consigo subir escadas e brincar com meus netos sem dor.',
+      'Gostei muito da atenção em cada etapa. Hoje consigo subir escadas e brincar com meus netos sem dor.',
     author: 'Carlos V.',
   },
 ]
@@ -42,7 +42,7 @@ const Depoimentos = () => {
             Depoimentos
           </p>
           <h2 className="text-3xl font-extrabold text-zinc-900 sm:text-4xl">
-            A transformacao na vida dos nossos pacientes
+            A transformação na vida dos nossos pacientes
           </h2>
         </div>
 
